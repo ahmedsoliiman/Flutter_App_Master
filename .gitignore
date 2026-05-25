@@ -1,0 +1,11 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub/
+build/
+.fvm/
+*.log
+
+# Node/Backend
+node_modules/
+.env
